@@ -1,3 +1,4 @@
+<img width="603" height="364" alt="PBI2" src="https://github.com/user-attachments/assets/2b6c0e0b-0202-4e95-96ce-8d91e8ea379a" />
 # Northstar-Cybersecurity-Threats-and-Investigations
 ---
 
